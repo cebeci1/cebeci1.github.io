@@ -20,6 +20,10 @@ Gelişmiş RAG (Retrieval-Augmented Generation) altyapısına sahip, akıllı ya
 Namaz vakitleri, ezan alarmı, kıble, hatim grupları, Kur'an okuyucu ve daha fazlası; 24 dil desteğiyle.  
 [Gizlilik Politikası](https://cebeci1.github.io/ezan/gizlilik.html) · [Hesap Silme](https://cebeci1.github.io/ezan/hesap-silme.html)
 
+#### 🧪 <img src="pelican-pour/icon.png" width="30" align="center"> Pelican Pour
+Renkli sıvıları tüplere ayır, bedavacı kuşlara kaptırma! Tarih çağlarında geçen sonsuz renk sıralama bulmacası; metalik ve sedefli iksirler, çağın gizli isimleri.  
+[Gizlilik Politikası / Privacy Policy](https://cebeci1.github.io/pelican-pour/gizlilik.html)
+
 ---
 
 ### 🌐 ZaiC Player: 16 Dilde Destek / 16 Languages
