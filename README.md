@@ -24,6 +24,10 @@ Namaz vakitleri, ezan alarmı, kıble, hatim grupları, Kur'an okuyucu ve daha f
 Renkli sıvıları tüplere ayır, bedavacı kuşlara kaptırma! Tarih çağlarında geçen sonsuz renk sıralama bulmacası; metalik ve sedefli iksirler, çağın gizli isimleri.  
 [Gizlilik Politikası / Privacy Policy](https://cebeci1.github.io/pelican-pour/gizlilik.html)
 
+#### 🎶 <img src="isik-damlasi/icon.png" width="30" align="center"> Işık Damlası · Glow Melody
+Karanlığı aydınlat, yukarı tırman! Yaktığın her çiçek bir nota çalar; turun sonunda kendi melodin olur. Sonsuz mod, Yolculuk levelleri ve Günlük Tırmanış; 30 dil desteğiyle.  
+[Gizlilik Politikası / Privacy Policy / سياسة الخصوصية](https://cebeci1.github.io/isik-damlasi/gizlilik.html)
+
 ---
 
 ### 🌐 ZaiC Player: 16 Dilde Destek / 16 Languages
