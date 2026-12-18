@@ -28,6 +28,10 @@ Renkli sıvıları tüplere ayır, bedavacı kuşlara kaptırma! Tarih çağlar�
 Karanlığı aydınlat, yukarı tırman! Yaktığın her çiçek bir nota çalar; turun sonunda kendi melodin olur. Sonsuz mod, Yolculuk levelleri ve Günlük Tırmanış; 30 dil desteğiyle.  
 [Gizlilik Politikası / Privacy Policy / سياسة الخصوصية](https://cebeci1.github.io/isik-damlasi/gizlilik.html)
 
+#### 🌀 <img src="arifler/icon.png" width="30" align="center"> Âriflerin Yolu
+Âriflerin Satrancı'ndan ilham alan manevi yolculuk oyunu: topacı çevir, yılanlardan sakın, Zümrüd-ü Anka ile yüksel ve 101. kare Visâl'e ulaş. Her karenin Osmanlıca yazılışı ve açıklaması; 30 dil desteğiyle.  
+[Gizlilik Politikası / Privacy Policy](https://cebeci1.github.io/arifler/gizlilik.html) · [Kullanım Koşulları / Terms of Use](https://cebeci1.github.io/arifler/eula.html)
+
 ---
 
 ### 🌐 ZaiC Player: 16 Dilde Destek / 16 Languages
