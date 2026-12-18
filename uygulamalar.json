@@ -55,7 +55,10 @@
   },
   {
    "id": "web.mathocam",
-   "name": "Sanal Matematik Öğretmeni",
+   "name": {
+    "tr": "Sanal Matematik Öğretmeni",
+    "en": "Virtual Math Teacher"
+   },
    "url": "https://mathocam7.onrender.com/",
    "emoji": "➗",
    "color": "grape",
@@ -67,7 +70,10 @@
   },
   {
    "id": "web.kimyaci",
-   "name": "Sanal Kimya Öğretmeni",
+   "name": {
+    "tr": "Sanal Kimya Öğretmeni",
+    "en": "Virtual Chemistry Teacher"
+   },
    "url": "https://kimyaci.onrender.com/",
    "emoji": "🧪",
    "color": "mint",
@@ -79,7 +85,10 @@
   },
   {
    "id": "web.asistanim",
-   "name": "Asistanım",
+   "name": {
+    "tr": "Asistanım",
+    "en": "My Assistant"
+   },
    "url": "https://asistanim.onrender.com/",
    "emoji": "🤖",
    "color": "aqua",
