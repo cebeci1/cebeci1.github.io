@@ -1,0 +1,105 @@
+{
+ "version": 1,
+ "apps": [
+  {
+   "id": "com.zaic.player",
+   "name": "ZaiC Player",
+   "url": "https://play.google.com/store/apps/details?id=com.zaic.player",
+   "icon": "https://cebeci1.github.io/uygulamalar/player.png",
+   "emoji": "🎵",
+   "color": "coral",
+   "show": true,
+   "desc": {
+    "tr": "Pikap, radyo, TV ve YouTube",
+    "en": "Gramophone, radio, TV & YouTube"
+   }
+  },
+  {
+   "id": "com.zaic.shahid",
+   "name": "Shahid – Ezan & Vakit",
+   "url": "https://play.google.com/store/apps/details?id=com.zaic.shahid",
+   "icon": "https://cebeci1.github.io/uygulamalar/shahid.png",
+   "emoji": "🕌",
+   "color": "mint",
+   "show": true,
+   "desc": {
+    "tr": "Ezan vakitleri",
+    "en": "Prayer times"
+   }
+  },
+  {
+   "id": "com.zaic.isikdamlasi",
+   "name": "Glow Melody",
+   "url": "https://play.google.com/store/apps/details?id=com.zaic.isikdamlasi",
+   "icon": "https://cebeci1.github.io/uygulamalar/isikdamlasi.png",
+   "emoji": "💧",
+   "color": "aqua",
+   "show": false,
+   "desc": {
+    "tr": "Işık ve müzik oyunu",
+    "en": "Light & music game"
+   }
+  },
+  {
+   "id": "com.zaic.pelicanpour",
+   "name": "Pelican Pour",
+   "url": "https://play.google.com/store/apps/details?id=com.zaic.pelicanpour",
+   "icon": "https://cebeci1.github.io/uygulamalar/pelicanpour.png",
+   "emoji": "🦩",
+   "color": "gold",
+   "show": false,
+   "desc": {
+    "tr": "Oyun",
+    "en": "Game"
+   }
+  },
+  {
+   "id": "web.mathocam",
+   "name": "Sanal Matematik Öğretmeni",
+   "url": "https://mathocam7.onrender.com/",
+   "emoji": "➗",
+   "color": "grape",
+   "show": true,
+   "desc": {
+    "tr": "Yapay zekâ matematik öğretmeni",
+    "en": "AI math teacher"
+   }
+  },
+  {
+   "id": "web.kimyaci",
+   "name": "Sanal Kimya Öğretmeni",
+   "url": "https://kimyaci.onrender.com/",
+   "emoji": "🧪",
+   "color": "mint",
+   "show": true,
+   "desc": {
+    "tr": "Yapay zekâ kimya öğretmeni",
+    "en": "AI chemistry teacher"
+   }
+  },
+  {
+   "id": "web.asistanim",
+   "name": "Asistanım",
+   "url": "https://asistanim.onrender.com/",
+   "emoji": "🤖",
+   "color": "aqua",
+   "show": true,
+   "desc": {
+    "tr": "Yapay zekâ asistanı",
+    "en": "AI assistant"
+   }
+  },
+  {
+   "id": "web.zafercebeci",
+   "name": "ZaiC Design & Studio",
+   "url": "https://zafercebeci.pages.dev/",
+   "emoji": "🌐",
+   "color": "gold",
+   "show": true,
+   "desc": {
+    "tr": "Web sayfam",
+    "en": "My website"
+   }
+  }
+ ]
+}
