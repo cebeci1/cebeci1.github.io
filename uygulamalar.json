@@ -47,10 +47,10 @@
       "icon": "https://cebeci1.github.io/uygulamalar/pelicanpour.png",
       "emoji": "🦩",
       "color": "gold",
-      "show": false,
+      "show": true,
       "desc": {
-        "tr": "Oyun",
-        "en": "Game"
+        "tr": "İksir sıralama bulmacası",
+        "en": "Potion sorting puzzle"
       }
     },
     {
