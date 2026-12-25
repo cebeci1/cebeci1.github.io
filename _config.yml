@@ -1,0 +1,9 @@
+title: Zafer CEBECI | ZaiC Design & Studio
+plugins:
+  - jekyll-sitemap
+# Sayfa adı site adıyla aynı olunca tema ikinci bir H1 eklemez.
+defaults:
+  - scope:
+      path: ""
+    values:
+      title: Zafer CEBECI | ZaiC Design & Studio
